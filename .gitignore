@@ -1,0 +1,29 @@
+# Large dataset files
+dataset/train.ft.txt
+dataset/test.ft.txt
+
+# Model files
+model.pkl
+tfidf.pkl
+results/
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Windows
+Thumbs.db
+Desktop.ini

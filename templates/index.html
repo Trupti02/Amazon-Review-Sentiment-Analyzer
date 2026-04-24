@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Sentiment Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="page">
+    <div class="card">
+        <div class="top-badge">Mini Project</div>
+        <h1>🛒 Amazon Review Sentiment Analyzer</h1>
+        <p class="subtitle">
+            Enter any Amazon product review to check whether
+            the customer sentiment is Positive or Negative.
+        </p>
+
+        <form action="/predict" method="POST">
+            <label class="label">Enter Review</label>
+            <textarea name="review"
+                placeholder="Example: This product is absolutely amazing! Works perfectly and arrived on time."
+                required></textarea>
+            <button type="submit">🔍 Analyze Sentiment</button>
+        </form>
+
+        <div class="sample-box">
+            <strong>Sample Reviews to Try:</strong>
+            <p class="sample">😊 "Great product! Fast delivery and works perfectly."</p>
+            <p class="sample">😞 "Terrible product. Broke after one day. Complete waste of money."</p>
+            <p class="sample">🤔 "Not bad, but not worth the price either."</p>
+        </div>
+    </div>
+</div>
+</body>
+</html>

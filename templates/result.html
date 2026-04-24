@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result — Amazon Sentiment Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="page">
+    <div class="card result-card">
+        <div class="top-badge">Prediction Result</div>
+        <h1>🛒 Amazon Review Sentiment Analyzer</h1>
+        <p class="subtitle">Analysis completed successfully.</p>
+
+        <div class="result-box">
+            <div class="emoji-big">{{ emoji }}</div>
+            <h2 class="prediction {{ color }}">{{ prediction }} Review</h2>
+            <p class="conf-text">Model Confidence: <strong>{{ confidence }}%</strong></p>
+
+            <div class="bar-bg">
+                <div class="bar-fill {{ color }}" style="width: {{ confidence }}%;"></div>
+            </div>
+
+            <div class="model-tag">Model: Logistic Regression + TF-IDF Bigrams</div>
+
+            <div class="review-box">
+                <strong>Your Review:</strong>
+                <p>{{ review }}</p>
+            </div>
+        </div>
+
+        <a href="/" class="back-btn">⬅ Analyze Another Review</a>
+    </div>
+</div>
+</body>
+</html>
